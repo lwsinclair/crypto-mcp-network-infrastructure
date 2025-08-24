@@ -1,3 +1,5 @@
+[![MSeeP.ai Security Assessment Badge](https://mseep.net/pr/hive-intel-crypto-mcp-network-infrastructure-badge.png)](https://mseep.ai/app/hive-intel-crypto-mcp-network-infrastructure)
+
 # Hive MCP Network & Infrastructure
 
 ## Overview
